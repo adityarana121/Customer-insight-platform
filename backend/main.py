@@ -63,6 +63,26 @@ app.add_middleware(
 app.include_router(tickets.router)
 app.include_router(insights.router)
 
+@app.get("/health/groq")
+def groq_health():
+    """Ping Groq with a minimal request to verify connectivity + model."""
+    import ai_pipeline
+    try:
+        reply = ai_pipeline._call_groq(
+            messages=[{"role": "user", "content": "Reply with only the word OK."}],
+            max_tokens=5,
+        )
+        return {
+            "status": "ok",
+            "model": settings.groq_model,
+            "response": reply,
+        }
+    except Exception as exc:
+        return {
+            "status": "error",
+            "model": settings.groq_model,
+            "error": str(exc),
+        }
 
 @app.get("/")
 def health():

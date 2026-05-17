@@ -5,7 +5,7 @@ class Settings(BaseSettings):
     database_url: str = "sqlite:///./tickets.db"
     chroma_persist_dir: str = "./chroma_db"
     embedding_model: str = "all-MiniLM-L6-v2"
-    groq_model: str = "llama3-8b-8192"
+    groq_model: str = "llama-3.1-8b-instant"
 
     class Config:
         env_file = ".env"

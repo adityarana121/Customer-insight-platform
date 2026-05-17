@@ -1,101 +1,101 @@
 ticket_id,timestamp,customer_id,channel,message,agent_reply,product,order_value,customer_country,resolution_status
-TKT-D7F84FB9,2026-03-12T22:04:10.508182,CUST-2030,web,I ordered the wrong size. Can I exchange it?,Thank you for reaching out. We'll resolve this within 24 hours.,Monitor,136.32,DE,open
-TKT-F05512B5,2026-02-20T04:47:10.508182,CUST-5065,chat,The product quality is terrible. I'm very disappointed.,Your account has been unlocked. Please try again.,Phone Case,205.88,AU,open
-TKT-97813417,2026-04-21T11:21:10.508182,CUST-8807,email,My payment keeps getting declined even though my card is valid.,We've reshipped your order. Here's your new tracking number.,USB Hub,93.2,SG,resolved
-TKT-26F50395,2026-02-23T14:25:10.508182,CUST-1852,chat,The product I received is completely different from what I ordered.,,Tablet,260.93,FR,open
-TKT-B01A8891,2026-03-09T03:43:10.508182,CUST-7559,web,I ordered the wrong size. Can I exchange it?,Thank you for reaching out. We'll resolve this within 24 hours.,SmartWatch Pro,485.87,CA,pending
-TKT-1FC2CA7D,2026-04-20T16:25:10.508182,CUST-3796,chat,Can I change my delivery address after placing the order?,This has been resolved. Thank you for your patience.,Laptop Stand,464.61,DE,resolved
-TKT-912446C5,2026-02-26T08:56:10.508182,CUST-8659,chat,When will you restock this item? It's out of stock.,I'm sorry to hear about this. I've escalated your case to our team.,Laptop Stand,45.58,SG,open
-TKT-F9AAF1EC,2026-03-06T20:05:10.508182,CUST-4234,chat,My review was removed without explanation. Why?,I'm sorry to hear about this. I've escalated your case to our team.,SmartWatch Pro,223.66,US,resolved
-TKT-53E2B5B5,2026-04-18T01:01:10.508182,CUST-2041,chat,The delivery estimate keeps changing. Very frustrating.,I apologize for the inconvenience. A refund has been processed.,Wireless Earbuds,56.74,US,pending
-TKT-04A3A279,2026-03-08T04:22:10.508182,CUST-6534,email,My payment keeps getting declined even though my card is valid.,Thank you for reaching out. We'll resolve this within 24 hours.,Phone Case,54.05,UK,open
-TKT-2065FD0F,2026-04-22T23:38:10.508182,CUST-2690,email,Love the quality! How do I register my product?,We've reshipped your order. Here's your new tracking number.,Keyboard,266.33,FR,resolved
-TKT-EFB06365,2026-03-18T15:05:10.508182,CUST-2612,web,I was charged twice for my purchase. Please refund the extra charge.,,Monitor,108.95,UK,open
-TKT-72792800,2026-04-22T02:07:10.508182,CUST-6302,chat,My review was removed without explanation. Why?,I apologize for the inconvenience. A refund has been processed.,Wireless Earbuds,203.46,DE,resolved
-TKT-DD799A35,2026-02-27T05:04:10.508182,CUST-6384,email,The subscription I cancelled is still charging me.,Thank you for reaching out. We'll resolve this within 24 hours.,Monitor,57.76,FR,open
-TKT-ABD852F3,2026-05-05T17:07:10.508182,CUST-1015,email,Great product! Just wondering about the warranty terms.,,USB Hub,448.77,IN,open
-TKT-88006837,2026-05-09T10:11:10.508182,CUST-2427,chat,When will you restock this item? It's out of stock.,,Keyboard,102.13,IN,pending
-TKT-81440EB7,2026-04-15T00:42:10.508182,CUST-5081,email,Great product! Just wondering about the warranty terms.,,Phone Case,326.74,AU,pending
-TKT-3FE4E39F,2026-02-14T16:35:10.508182,CUST-3829,web,The coupon code isn't working at checkout. Please help.,Thank you for reaching out. We'll resolve this within 24 hours.,Laptop Stand,179.46,SG,open
-TKT-36A622FE,2026-02-16T11:10:10.508182,CUST-4915,web,I can't log into my account. The password reset isn't working.,Your account has been unlocked. Please try again.,Tablet,28.09,CA,open
-TKT-24782EDA,2026-04-29T19:52:10.508182,CUST-5467,chat,When will you restock this item? It's out of stock.,I'm sorry to hear about this. I've escalated your case to our team.,Laptop Stand,193.3,US,pending
-TKT-C5820384,2026-03-12T08:03:10.508182,CUST-4709,chat,Can I change my delivery address after placing the order?,Your account has been unlocked. Please try again.,Keyboard,265.16,IN,resolved
-TKT-12372366,2026-04-10T07:52:10.508182,CUST-9669,chat,Your website crashed when I was placing my order. Was it charged?,,Laptop Stand,36.45,CA,open
-TKT-DDF38755,2026-04-14T01:44:10.508182,CUST-5906,email,Quick question about compatibility with my other devices.,I'm sorry to hear about this. I've escalated your case to our team.,Tablet,321.22,AU,resolved
-TKT-ED121B95,2026-05-01T05:37:10.508182,CUST-9797,web,I can't log into my account. The password reset isn't working.,Your account has been unlocked. Please try again.,Keyboard,225.07,US,resolved
-TKT-2E42D9B9,2026-04-16T18:09:10.508182,CUST-2664,chat,Great product! Just wondering about the warranty terms.,,Laptop Stand,223.94,SG,open
-TKT-A156ACC0,2026-04-10T17:24:10.508182,CUST-7074,email,Quick question about compatibility with my other devices.,Your account has been unlocked. Please try again.,Keyboard,498.58,FR,pending
-TKT-B60C5769,2026-04-04T15:54:10.508182,CUST-3103,email,Great product! Just wondering about the warranty terms.,Your account has been unlocked. Please try again.,Wireless Earbuds,274.11,IN,resolved
-TKT-DE1013BC,2026-04-18T15:39:10.508182,CUST-2166,chat,My payment keeps getting declined even though my card is valid.,,Tablet,257.12,US,pending
-TKT-070A4C0F,2026-02-11T00:39:10.508182,CUST-6440,web,My order ORD-276752 hasn't arrived yet. It's been 2 weeks!,We've reshipped your order. Here's your new tracking number.,Keyboard,77.11,AU,pending
-TKT-0EB544CB,2026-02-23T22:53:10.508182,CUST-8453,web,The item arrived damaged. I need a replacement immediately.,Your account has been unlocked. Please try again.,Keyboard,466.74,US,open
-TKT-7C53BEDA,2026-03-03T12:54:10.508182,CUST-2157,chat,My package was marked as delivered but I never received it.,I apologize for the inconvenience. A refund has been processed.,Phone Case,452.95,IN,pending
-TKT-14B251FE,2026-03-21T08:42:10.508182,CUST-3956,email,My package was marked as delivered but I never received it.,,Phone Case,423.58,DE,pending
-TKT-E367EE7C,2026-03-03T22:08:10.508182,CUST-1623,web,The product I received is completely different from what I ordered.,Thank you for reaching out. We'll resolve this within 24 hours.,Tablet,36.04,CA,open
-TKT-1180A05F,2026-04-05T13:04:10.508182,CUST-9182,email,My payment keeps getting declined even though my card is valid.,,Phone Case,159.5,FR,open
-TKT-8C233367,2026-03-03T22:59:10.508182,CUST-8652,web,The tracking number you provided doesn't show any updates.,We've reshipped your order. Here's your new tracking number.,USB Hub,279.82,UK,open
-TKT-D39232AE,2026-03-16T10:26:10.508182,CUST-1114,email,The setup instructions are confusing. Can you help?,Your account has been unlocked. Please try again.,Laptop Stand,416.46,SG,resolved
-TKT-25AF6116,2026-03-27T00:44:10.508182,CUST-2061,web,Can I change my delivery address after placing the order?,This has been resolved. Thank you for your patience.,Tablet,362.54,AU,resolved
-TKT-95AC96F2,2026-03-20T19:13:10.508182,CUST-1304,email,The item arrived damaged. I need a replacement immediately.,I'm sorry to hear about this. I've escalated your case to our team.,USB Hub,178.81,US,pending
-TKT-3DCF5488,2026-04-01T15:19:10.508182,CUST-5948,chat,I've been waiting on hold for 2 hours. This is unacceptable.,I apologize for the inconvenience. A refund has been processed.,Tablet,277.36,SG,open
-TKT-221C12E5,2026-04-08T17:17:10.508182,CUST-4078,web,My payment keeps getting declined even though my card is valid.,Your account has been unlocked. Please try again.,Laptop Stand,199.44,IN,resolved
-TKT-4CBCF319,2026-03-16T10:37:10.508182,CUST-5014,email,My order ORD-956835 hasn't arrived yet. It's been 2 weeks!,Thank you for reaching out. We'll resolve this within 24 hours.,Laptop Stand,336.59,CA,open
-TKT-95A0BB5D,2026-03-17T14:06:10.508182,CUST-4055,web,I ordered the wrong size. Can I exchange it?,I'm sorry to hear about this. I've escalated your case to our team.,Keyboard,51.73,IN,resolved
-TKT-91979289,2026-05-10T08:58:10.508182,CUST-9942,chat,The coupon code isn't working at checkout. Please help.,This has been resolved. Thank you for your patience.,Tablet,468.4,SG,resolved
-TKT-BC5DDC96,2026-05-11T04:55:10.508182,CUST-5349,web,The product I received is completely different from what I ordered.,Thank you for reaching out. We'll resolve this within 24 hours.,Monitor,479.37,SG,resolved
-TKT-4EC6DC69,2026-04-11T21:54:10.508182,CUST-1729,chat,My order ORD-745132 hasn't arrived yet. It's been 2 weeks!,We've reshipped your order. Here's your new tracking number.,Monitor,364.66,SG,resolved
-TKT-A2A154F6,2026-04-28T17:44:10.508182,CUST-7673,chat,I need an invoice for my business purchase.,I'm sorry to hear about this. I've escalated your case to our team.,SmartWatch Pro,383.72,AU,open
-TKT-296E5060,2026-04-06T10:42:10.508182,CUST-2306,chat,The setup instructions are confusing. Can you help?,,Keyboard,87.23,DE,pending
-TKT-6E6076DF,2026-02-27T20:53:10.508182,CUST-9870,email,The coupon code isn't working at checkout. Please help.,I'm sorry to hear about this. I've escalated your case to our team.,Phone Case,235.07,CA,resolved
-TKT-CF9C81C1,2026-05-04T08:39:10.508182,CUST-3173,web,Love the quality! How do I register my product?,This has been resolved. Thank you for your patience.,Wireless Earbuds,47.53,CA,resolved
-TKT-B08B3052,2026-02-21T09:09:10.508182,CUST-9474,email,Great product! Just wondering about the warranty terms.,Thank you for reaching out. We'll resolve this within 24 hours.,Wireless Earbuds,226.18,SG,open
-TKT-CB5DE30F,2026-03-11T10:40:10.508182,CUST-7032,web,My package was marked as delivered but I never received it.,Your account has been unlocked. Please try again.,Keyboard,355.18,US,pending
-TKT-B2F8A679,2026-03-07T00:41:10.508182,CUST-6017,web,Quick question about compatibility with my other devices.,Your account has been unlocked. Please try again.,Monitor,288.06,IN,open
-TKT-46CE00B3,2026-03-12T12:24:10.508182,CUST-9251,web,The item arrived damaged. I need a replacement immediately.,Your account has been unlocked. Please try again.,Wireless Earbuds,461.62,CA,resolved
-TKT-3595C513,2026-04-04T17:36:10.508182,CUST-7941,email,The subscription I cancelled is still charging me.,I'm sorry to hear about this. I've escalated your case to our team.,USB Hub,168.89,UK,open
-TKT-71DAACFF,2026-03-17T01:43:10.508182,CUST-5995,email,The setup instructions are confusing. Can you help?,This has been resolved. Thank you for your patience.,Wireless Earbuds,403.94,UK,resolved
-TKT-B73D284A,2026-02-20T10:42:10.508182,CUST-3663,email,The tracking number you provided doesn't show any updates.,This has been resolved. Thank you for your patience.,USB Hub,250.34,US,resolved
-TKT-F5520BBC,2026-04-17T16:15:10.508182,CUST-3230,web,The product I received is completely different from what I ordered.,This has been resolved. Thank you for your patience.,SmartWatch Pro,105.49,US,resolved
-TKT-44F2F5E1,2026-05-04T00:18:10.508182,CUST-9795,web,I received someone else's order. Please sort this out.,I'm sorry to hear about this. I've escalated your case to our team.,SmartWatch Pro,419.58,AU,resolved
-TKT-F63F98A7,2026-03-28T21:07:10.508182,CUST-4088,chat,When will you restock this item? It's out of stock.,Your account has been unlocked. Please try again.,Tablet,157.84,US,resolved
-TKT-2B803AE2,2026-03-12T11:54:10.508182,CUST-6458,web,I can't log into my account. The password reset isn't working.,Thank you for reaching out. We'll resolve this within 24 hours.,Keyboard,227.06,DE,resolved
-TKT-B36F3ABE,2026-04-02T16:44:10.508182,CUST-7702,web,I ordered the wrong size. Can I exchange it?,,Tablet,207.23,IN,pending
-TKT-165C8079,2026-05-08T02:50:10.508182,CUST-6808,email,I've been waiting on hold for 2 hours. This is unacceptable.,Your account has been unlocked. Please try again.,Keyboard,63.06,AU,resolved
-TKT-CB2526CE,2026-03-14T14:15:10.508182,CUST-9800,email,When will you restock this item? It's out of stock.,This has been resolved. Thank you for your patience.,Laptop Stand,489.03,IN,resolved
-TKT-6656D9A0,2026-02-23T19:13:10.508182,CUST-8749,email,My package was marked as delivered but I never received it.,,Monitor,495.2,US,open
-TKT-F9F54A22,2026-03-17T13:47:10.508182,CUST-1662,chat,The tracking number you provided doesn't show any updates.,We've reshipped your order. Here's your new tracking number.,SmartWatch Pro,230.91,DE,resolved
-TKT-1B8F6A27,2026-03-17T15:46:10.508182,CUST-3014,chat,I want to return this product. It doesn't work as advertised.,We've reshipped your order. Here's your new tracking number.,Keyboard,125.35,US,open
-TKT-6F709BEA,2026-03-09T23:30:10.508182,CUST-2666,email,I was charged twice for my purchase. Please refund the extra charge.,,Wireless Earbuds,28.77,UK,open
-TKT-670273AF,2026-03-11T00:07:10.508182,CUST-4011,web,Can I change my delivery address after placing the order?,Your account has been unlocked. Please try again.,Monitor,17.32,DE,open
-TKT-D38C17BF,2026-03-24T22:13:10.508182,CUST-1075,web,Can I change my delivery address after placing the order?,I apologize for the inconvenience. A refund has been processed.,Laptop Stand,465.81,CA,open
-TKT-7D46B3D8,2026-05-02T20:00:10.508182,CUST-3590,chat,My package was marked as delivered but I never received it.,We've reshipped your order. Here's your new tracking number.,Phone Case,249.64,CA,resolved
-TKT-5074424D,2026-03-17T07:25:10.508182,CUST-7513,chat,Your website crashed when I was placing my order. Was it charged?,Your account has been unlocked. Please try again.,Phone Case,381.11,SG,pending
-TKT-C9251174,2026-04-11T22:50:10.508182,CUST-1404,web,I received someone else's order. Please sort this out.,I apologize for the inconvenience. A refund has been processed.,Wireless Earbuds,69.74,AU,resolved
-TKT-F559151A,2026-04-17T06:10:10.508182,CUST-7408,email,I ordered the wrong size. Can I exchange it?,Thank you for reaching out. We'll resolve this within 24 hours.,USB Hub,374.81,CA,open
-TKT-7D244269,2026-05-05T05:51:10.508182,CUST-8832,chat,Can I change my delivery address after placing the order?,Your account has been unlocked. Please try again.,Keyboard,256.31,AU,resolved
-TKT-A8ABA5B7,2026-02-14T14:58:10.508182,CUST-5458,chat,The delivery estimate keeps changing. Very frustrating.,Thank you for reaching out. We'll resolve this within 24 hours.,Phone Case,33.93,US,open
-TKT-A49443A6,2026-03-07T22:12:10.508182,CUST-3451,email,When will you restock this item? It's out of stock.,I'm sorry to hear about this. I've escalated your case to our team.,Phone Case,161.3,UK,resolved
-TKT-79BDE555,2026-03-30T01:13:10.508182,CUST-2355,web,The coupon code isn't working at checkout. Please help.,Your account has been unlocked. Please try again.,Wireless Earbuds,56.78,UK,pending
-TKT-36492AF2,2026-02-18T18:54:10.508182,CUST-9797,web,I want to return this product. It doesn't work as advertised.,Your account has been unlocked. Please try again.,Keyboard,176.05,FR,resolved
-TKT-031DE455,2026-03-20T13:15:10.508182,CUST-7083,email,I can't log into my account. The password reset isn't working.,Thank you for reaching out. We'll resolve this within 24 hours.,SmartWatch Pro,463.25,IN,open
-TKT-1217F78C,2026-03-27T05:09:10.508182,CUST-4693,chat,The tracking number you provided doesn't show any updates.,I'm sorry to hear about this. I've escalated your case to our team.,Phone Case,475.94,DE,pending
-TKT-ECBFCC80,2026-03-09T23:09:10.508182,CUST-9589,chat,The tracking number you provided doesn't show any updates.,,Phone Case,21.67,IN,open
-TKT-6C7E5B29,2026-02-28T20:28:10.508182,CUST-9814,chat,Can I change my delivery address after placing the order?,Your account has been unlocked. Please try again.,Laptop Stand,144.87,AU,pending
-TKT-D9934E51,2026-03-28T16:46:10.508182,CUST-8496,web,I've been waiting on hold for 2 hours. This is unacceptable.,This has been resolved. Thank you for your patience.,Laptop Stand,388.66,AU,resolved
-TKT-AA58D90A,2026-04-10T23:12:10.508182,CUST-5523,web,My package was marked as delivered but I never received it.,Thank you for reaching out. We'll resolve this within 24 hours.,Tablet,452.01,US,resolved
-TKT-A4276B5B,2026-02-22T02:58:10.508182,CUST-3396,email,The delivery estimate keeps changing. Very frustrating.,Thank you for reaching out. We'll resolve this within 24 hours.,Monitor,200.08,AU,pending
-TKT-94137C21,2026-04-30T04:32:10.508182,CUST-5302,email,The tracking number you provided doesn't show any updates.,,Monitor,220.38,US,pending
-TKT-CEE819B0,2026-04-26T00:08:10.508182,CUST-8818,email,I need an invoice for my business purchase.,I'm sorry to hear about this. I've escalated your case to our team.,Tablet,317.83,UK,resolved
-TKT-01B954F1,2026-03-22T21:12:10.508182,CUST-4462,chat,I ordered the wrong size. Can I exchange it?,,Phone Case,411.85,FR,open
-TKT-E2CDC4A5,2026-05-02T07:50:10.508182,CUST-3236,email,The delivery estimate keeps changing. Very frustrating.,Thank you for reaching out. We'll resolve this within 24 hours.,Wireless Earbuds,298.0,US,pending
-TKT-3C29A9EC,2026-03-20T00:45:10.508182,CUST-1298,web,The coupon code isn't working at checkout. Please help.,I apologize for the inconvenience. A refund has been processed.,USB Hub,484.3,FR,open
-TKT-C39FFDBE,2026-03-24T03:04:10.508182,CUST-6680,email,The subscription I cancelled is still charging me.,Your account has been unlocked. Please try again.,Wireless Earbuds,226.25,AU,open
-TKT-F21409B0,2026-02-21T01:04:10.508182,CUST-8218,chat,I can't log into my account. The password reset isn't working.,Your account has been unlocked. Please try again.,Keyboard,405.46,CA,open
-TKT-6D8A099D,2026-02-22T23:26:10.508182,CUST-3000,email,My review was removed without explanation. Why?,,Phone Case,60.66,CA,open
-TKT-CB7B7EFE,2026-02-14T07:40:10.508182,CUST-3490,chat,The subscription I cancelled is still charging me.,I'm sorry to hear about this. I've escalated your case to our team.,USB Hub,270.5,SG,resolved
-TKT-4E2DAB75,2026-03-20T14:28:10.508182,CUST-1123,email,I can't log into my account. The password reset isn't working.,Your account has been unlocked. Please try again.,Tablet,149.49,DE,open
-TKT-B6039F56,2026-03-27T20:42:10.508182,CUST-3699,email,I ordered the wrong size. Can I exchange it?,I'm sorry to hear about this. I've escalated your case to our team.,Phone Case,484.57,US,open
-TKT-2A72360E,2026-03-15T11:53:10.508182,CUST-6339,email,Great product! Just wondering about the warranty terms.,We've reshipped your order. Here's your new tracking number.,SmartWatch Pro,127.78,AU,resolved
-TKT-5FE3BFA3,2026-03-10T05:03:10.508182,CUST-1996,web,The setup instructions are confusing. Can you help?,,SmartWatch Pro,190.4,DE,open
-TKT-8667651B,2026-03-19T19:37:10.508182,CUST-3627,email,My order ORD-356882 hasn't arrived yet. It's been 2 weeks!,Thank you for reaching out. We'll resolve this within 24 hours.,Wireless Earbuds,423.13,US,open
-TKT-497BA38F,2026-03-19T09:36:10.508182,CUST-3452,chat,My package was marked as delivered but I never received it.,,Tablet,424.52,FR,open
+TKT-674420F9,2026-02-21T07:02:43.456187,CUST-8444,email,I received someone else's order. Please sort this out.,I apologize for the inconvenience. A refund has been processed.,Keyboard,76.5,SG,resolved
+TKT-54F8879C,2026-04-07T12:43:43.456187,CUST-6325,web,The tracking number you provided doesn't show any updates.,I'm sorry to hear about this. I've escalated your case to our team.,Laptop Stand,174.52,FR,resolved
+TKT-9D1D0492,2026-02-18T04:39:43.456187,CUST-1786,web,The coupon code isn't working at checkout. Please help.,This has been resolved. Thank you for your patience.,Wireless Earbuds,373.56,FR,resolved
+TKT-9A7DDB81,2026-03-17T17:16:43.456187,CUST-5108,web,The subscription I cancelled is still charging me.,I'm sorry to hear about this. I've escalated your case to our team.,USB Hub,359.48,FR,open
+TKT-1F46CEF4,2026-04-20T04:59:43.456187,CUST-8310,chat,I need an invoice for my business purchase.,This has been resolved. Thank you for your patience.,Tablet,99.33,SG,resolved
+TKT-D2FF716F,2026-04-20T04:07:43.456187,CUST-1809,chat,My review was removed without explanation. Why?,,USB Hub,477.13,US,pending
+TKT-43176556,2026-04-10T00:59:43.456187,CUST-6842,email,I want to return this product. It doesn't work as advertised.,,SmartWatch Pro,485.31,US,pending
+TKT-5A355D0C,2026-04-09T20:44:43.456187,CUST-5878,email,When will you restock this item? It's out of stock.,I'm sorry to hear about this. I've escalated your case to our team.,SmartWatch Pro,59.6,IN,resolved
+TKT-E2CE42E8,2026-04-07T12:54:43.456187,CUST-6217,web,The subscription I cancelled is still charging me.,I apologize for the inconvenience. A refund has been processed.,Phone Case,364.48,AU,resolved
+TKT-5256E1F9,2026-04-13T22:59:43.456187,CUST-8494,email,My package was marked as delivered but I never received it.,We've reshipped your order. Here's your new tracking number.,SmartWatch Pro,402.69,SG,open
+TKT-14AA6341,2026-05-04T12:38:43.456187,CUST-4122,web,The item arrived damaged. I need a replacement immediately.,Thank you for reaching out. We'll resolve this within 24 hours.,Keyboard,244.71,UK,resolved
+TKT-5DDD55DD,2026-04-12T01:12:43.456187,CUST-2907,chat,The subscription I cancelled is still charging me.,,USB Hub,22.07,DE,open
+TKT-4576B58B,2026-03-30T13:06:43.456187,CUST-7145,chat,Great product! Just wondering about the warranty terms.,Thank you for reaching out. We'll resolve this within 24 hours.,USB Hub,204.24,US,resolved
+TKT-8B16C08C,2026-04-23T09:33:43.456187,CUST-6359,email,The item arrived damaged. I need a replacement immediately.,I'm sorry to hear about this. I've escalated your case to our team.,Phone Case,388.13,US,open
+TKT-0D4B3A8A,2026-03-15T21:11:43.456187,CUST-7150,web,Great product! Just wondering about the warranty terms.,This has been resolved. Thank you for your patience.,Laptop Stand,319.74,SG,resolved
+TKT-D289B2CE,2026-02-24T17:12:43.456187,CUST-6037,web,I need an invoice for my business purchase.,Your account has been unlocked. Please try again.,Wireless Earbuds,131.92,DE,resolved
+TKT-E849D470,2026-04-27T02:38:43.456187,CUST-4831,web,I need an invoice for my business purchase.,Your account has been unlocked. Please try again.,USB Hub,288.85,IN,resolved
+TKT-02BCB130,2026-05-06T14:38:43.456187,CUST-3764,email,The coupon code isn't working at checkout. Please help.,Thank you for reaching out. We'll resolve this within 24 hours.,Laptop Stand,412.8,CA,resolved
+TKT-A153D65E,2026-03-20T01:55:43.456187,CUST-4140,chat,The product I received is completely different from what I ordered.,This has been resolved. Thank you for your patience.,SmartWatch Pro,492.86,DE,resolved
+TKT-247E119B,2026-04-15T04:40:43.456187,CUST-2838,web,Love the quality! How do I register my product?,Thank you for reaching out. We'll resolve this within 24 hours.,Laptop Stand,469.22,DE,resolved
+TKT-69EE4619,2026-03-22T09:16:43.456187,CUST-8156,email,My review was removed without explanation. Why?,This has been resolved. Thank you for your patience.,Tablet,134.62,CA,resolved
+TKT-C2689C66,2026-05-13T03:26:43.456187,CUST-3117,email,The product I received is completely different from what I ordered.,I apologize for the inconvenience. A refund has been processed.,Wireless Earbuds,426.89,IN,open
+TKT-72D307B5,2026-04-18T04:06:43.456187,CUST-7130,email,The coupon code isn't working at checkout. Please help.,,Monitor,89.66,CA,open
+TKT-C4341D4D,2026-03-07T17:51:43.456187,CUST-4960,chat,My review was removed without explanation. Why?,We've reshipped your order. Here's your new tracking number.,Tablet,158.03,US,resolved
+TKT-81566E9B,2026-04-26T15:25:43.456187,CUST-7390,chat,When will you restock this item? It's out of stock.,Thank you for reaching out. We'll resolve this within 24 hours.,Tablet,153.86,US,resolved
+TKT-7183E230,2026-02-21T22:57:43.456187,CUST-6674,web,Your website crashed when I was placing my order. Was it charged?,I'm sorry to hear about this. I've escalated your case to our team.,Monitor,347.78,DE,resolved
+TKT-EDF771DB,2026-04-01T09:56:43.456187,CUST-7229,email,I've been waiting on hold for 2 hours. This is unacceptable.,,SmartWatch Pro,214.46,AU,pending
+TKT-36C38D23,2026-03-13T17:39:43.456187,CUST-1233,chat,The setup instructions are confusing. Can you help?,Your account has been unlocked. Please try again.,SmartWatch Pro,209.45,UK,open
+TKT-B5222AEE,2026-02-19T18:27:43.456187,CUST-9607,chat,I've been waiting on hold for 2 hours. This is unacceptable.,We've reshipped your order. Here's your new tracking number.,Tablet,413.35,DE,resolved
+TKT-EF702432,2026-02-25T12:44:43.456187,CUST-9726,email,The delivery estimate keeps changing. Very frustrating.,,Keyboard,197.79,FR,open
+TKT-7D1F1113,2026-04-08T22:23:43.456187,CUST-5912,web,I can't log into my account. The password reset isn't working.,Thank you for reaching out. We'll resolve this within 24 hours.,Monitor,187.98,IN,pending
+TKT-130604A6,2026-03-11T13:24:43.456187,CUST-3050,web,The item arrived damaged. I need a replacement immediately.,,Phone Case,395.23,DE,open
+TKT-CF66F729,2026-03-04T12:49:43.456187,CUST-8837,web,The setup instructions are confusing. Can you help?,,Keyboard,197.87,FR,open
+TKT-C27E417B,2026-03-16T14:16:43.456187,CUST-1885,email,When will you restock this item? It's out of stock.,,Tablet,113.88,SG,open
+TKT-473B8B0A,2026-04-19T00:09:43.456187,CUST-2406,chat,Great product! Just wondering about the warranty terms.,This has been resolved. Thank you for your patience.,Phone Case,326.57,AU,resolved
+TKT-2AE7D0E2,2026-02-17T05:24:43.456187,CUST-3126,web,Quick question about compatibility with my other devices.,Thank you for reaching out. We'll resolve this within 24 hours.,USB Hub,216.96,AU,resolved
+TKT-A285752B,2026-05-10T06:08:43.456187,CUST-2640,email,The item arrived damaged. I need a replacement immediately.,,Monitor,130.3,US,pending
+TKT-F67C9198,2026-05-02T09:06:43.456187,CUST-1800,web,I ordered the wrong size. Can I exchange it?,I apologize for the inconvenience. A refund has been processed.,Monitor,440.21,AU,open
+TKT-2B0FE16E,2026-03-03T01:26:43.456187,CUST-9206,chat,Great product! Just wondering about the warranty terms.,We've reshipped your order. Here's your new tracking number.,Wireless Earbuds,59.23,US,resolved
+TKT-DB66BD29,2026-03-30T19:17:43.456187,CUST-1811,chat,My payment keeps getting declined even though my card is valid.,I apologize for the inconvenience. A refund has been processed.,Wireless Earbuds,411.6,AU,pending
+TKT-5028CC9A,2026-03-09T14:45:43.456187,CUST-8616,chat,The subscription I cancelled is still charging me.,This has been resolved. Thank you for your patience.,Monitor,386.85,DE,resolved
+TKT-755E7DE6,2026-03-15T17:34:43.456187,CUST-2163,web,I want to return this product. It doesn't work as advertised.,Your account has been unlocked. Please try again.,SmartWatch Pro,292.26,FR,open
+TKT-C44B7A13,2026-03-09T20:17:43.456187,CUST-9280,web,I can't log into my account. The password reset isn't working.,I apologize for the inconvenience. A refund has been processed.,Laptop Stand,318.54,FR,resolved
+TKT-51FBBDCE,2026-02-28T09:56:43.456187,CUST-8655,chat,The setup instructions are confusing. Can you help?,,Phone Case,348.16,IN,pending
+TKT-E25A4AF4,2026-04-12T02:54:43.456187,CUST-1236,web,Can I change my delivery address after placing the order?,I apologize for the inconvenience. A refund has been processed.,Laptop Stand,17.31,CA,resolved
+TKT-1300F16A,2026-04-11T11:22:43.456187,CUST-4713,email,When will you restock this item? It's out of stock.,We've reshipped your order. Here's your new tracking number.,Tablet,222.43,UK,resolved
+TKT-3D1D49CC,2026-04-22T22:05:43.456187,CUST-1060,chat,I received someone else's order. Please sort this out.,Your account has been unlocked. Please try again.,Laptop Stand,127.51,FR,resolved
+TKT-E68FE8F7,2026-03-25T15:48:43.456187,CUST-9458,chat,The product quality is terrible. I'm very disappointed.,We've reshipped your order. Here's your new tracking number.,Monitor,26.89,AU,open
+TKT-04EED148,2026-05-10T19:40:43.456187,CUST-6444,web,My review was removed without explanation. Why?,,Keyboard,334.14,SG,pending
+TKT-B48DB0DF,2026-03-26T05:28:43.456187,CUST-1594,email,My review was removed without explanation. Why?,We've reshipped your order. Here's your new tracking number.,USB Hub,180.69,FR,open
+TKT-0BBAF011,2026-04-02T07:42:43.456187,CUST-7540,chat,The subscription I cancelled is still charging me.,Thank you for reaching out. We'll resolve this within 24 hours.,Phone Case,468.16,CA,resolved
+TKT-136C14C6,2026-02-19T13:16:43.456187,CUST-9861,chat,My order ORD-164372 hasn't arrived yet. It's been 2 weeks!,This has been resolved. Thank you for your patience.,Laptop Stand,441.74,UK,resolved
+TKT-1F9FEE41,2026-05-08T09:50:43.456187,CUST-2351,chat,My payment keeps getting declined even though my card is valid.,We've reshipped your order. Here's your new tracking number.,Laptop Stand,23.79,UK,resolved
+TKT-602983C0,2026-04-20T14:53:43.456187,CUST-6598,email,I've been waiting on hold for 2 hours. This is unacceptable.,Your account has been unlocked. Please try again.,USB Hub,489.27,CA,open
+TKT-6D4ADAE4,2026-04-25T05:17:43.456187,CUST-4659,email,The setup instructions are confusing. Can you help?,This has been resolved. Thank you for your patience.,Phone Case,221.82,US,resolved
+TKT-05DD45B9,2026-05-12T17:51:43.456187,CUST-1881,email,The coupon code isn't working at checkout. Please help.,We've reshipped your order. Here's your new tracking number.,Phone Case,119.09,UK,open
+TKT-4258B158,2026-03-02T01:58:43.456187,CUST-9718,chat,The product I received is completely different from what I ordered.,I apologize for the inconvenience. A refund has been processed.,Monitor,317.6,FR,pending
+TKT-AA464D95,2026-03-29T05:42:43.456187,CUST-5093,chat,I've been waiting on hold for 2 hours. This is unacceptable.,,Phone Case,159.04,UK,pending
+TKT-60703B24,2026-05-08T11:58:43.456187,CUST-3066,email,I ordered the wrong size. Can I exchange it?,I'm sorry to hear about this. I've escalated your case to our team.,USB Hub,314.15,CA,pending
+TKT-DE18D537,2026-03-31T23:27:43.456187,CUST-6561,web,My payment keeps getting declined even though my card is valid.,This has been resolved. Thank you for your patience.,Monitor,171.72,SG,resolved
+TKT-EDF6EDAA,2026-02-28T23:45:43.456187,CUST-3274,web,I've been waiting on hold for 2 hours. This is unacceptable.,,Laptop Stand,156.55,AU,open
+TKT-F2A55C69,2026-03-07T16:43:43.456187,CUST-5647,chat,The item arrived damaged. I need a replacement immediately.,I apologize for the inconvenience. A refund has been processed.,SmartWatch Pro,98.15,DE,open
+TKT-1FDE676F,2026-02-21T12:15:43.456187,CUST-6449,web,I ordered the wrong size. Can I exchange it?,We've reshipped your order. Here's your new tracking number.,Phone Case,36.75,SG,open
+TKT-7E32D3B8,2026-04-19T12:45:43.456187,CUST-5513,web,I want to return this product. It doesn't work as advertised.,I'm sorry to hear about this. I've escalated your case to our team.,SmartWatch Pro,423.2,CA,resolved
+TKT-4B979268,2026-04-22T00:23:43.456187,CUST-8334,web,The subscription I cancelled is still charging me.,We've reshipped your order. Here's your new tracking number.,Monitor,169.31,FR,resolved
+TKT-C3C37DB3,2026-03-28T23:34:43.456187,CUST-6431,email,The setup instructions are confusing. Can you help?,,Laptop Stand,259.31,IN,open
+TKT-41A122AC,2026-02-23T04:53:43.456187,CUST-1419,web,My package was marked as delivered but I never received it.,Thank you for reaching out. We'll resolve this within 24 hours.,Wireless Earbuds,339.4,DE,pending
+TKT-F9763A08,2026-03-16T20:24:43.456187,CUST-7550,chat,Love the quality! How do I register my product?,We've reshipped your order. Here's your new tracking number.,Laptop Stand,406.54,SG,resolved
+TKT-6B593694,2026-03-30T09:16:43.456187,CUST-1237,chat,The coupon code isn't working at checkout. Please help.,I'm sorry to hear about this. I've escalated your case to our team.,Tablet,100.88,UK,open
+TKT-620D0787,2026-04-22T10:55:43.456187,CUST-6603,chat,I ordered the wrong size. Can I exchange it?,Thank you for reaching out. We'll resolve this within 24 hours.,Laptop Stand,164.39,UK,open
+TKT-DE7EE6A2,2026-05-15T19:13:43.456187,CUST-7960,web,The product I received is completely different from what I ordered.,I'm sorry to hear about this. I've escalated your case to our team.,Monitor,32.89,SG,open
+TKT-905D2003,2026-04-28T16:41:43.456187,CUST-7473,chat,The delivery estimate keeps changing. Very frustrating.,We've reshipped your order. Here's your new tracking number.,SmartWatch Pro,162.88,DE,pending
+TKT-4941F5E3,2026-02-26T08:50:43.456187,CUST-2437,web,My package was marked as delivered but I never received it.,We've reshipped your order. Here's your new tracking number.,SmartWatch Pro,142.77,IN,open
+TKT-153B87CA,2026-04-23T10:56:43.456187,CUST-3388,web,I was charged twice for my purchase. Please refund the extra charge.,I apologize for the inconvenience. A refund has been processed.,USB Hub,459.51,FR,resolved
+TKT-6524E4D5,2026-04-27T01:24:43.456187,CUST-7360,chat,I've been waiting on hold for 2 hours. This is unacceptable.,This has been resolved. Thank you for your patience.,Tablet,442.69,US,resolved
+TKT-C6308682,2026-04-27T23:29:43.456187,CUST-5712,web,I was charged twice for my purchase. Please refund the extra charge.,I'm sorry to hear about this. I've escalated your case to our team.,USB Hub,434.26,DE,open
+TKT-2D7A970C,2026-03-17T20:03:43.456187,CUST-9157,chat,My review was removed without explanation. Why?,We've reshipped your order. Here's your new tracking number.,Tablet,182.82,US,open
+TKT-3D09B51C,2026-04-21T08:15:43.456187,CUST-6918,email,I want to return this product. It doesn't work as advertised.,We've reshipped your order. Here's your new tracking number.,Monitor,103.69,SG,resolved
+TKT-01A9FF28,2026-03-18T16:58:43.456187,CUST-2557,email,I received someone else's order. Please sort this out.,This has been resolved. Thank you for your patience.,Keyboard,48.71,UK,resolved
+TKT-43F30589,2026-05-08T10:35:43.456187,CUST-6133,chat,When will you restock this item? It's out of stock.,This has been resolved. Thank you for your patience.,Phone Case,48.87,AU,resolved
+TKT-44E95B07,2026-03-30T04:11:43.456187,CUST-6771,email,Your website crashed when I was placing my order. Was it charged?,This has been resolved. Thank you for your patience.,Laptop Stand,91.78,FR,resolved
+TKT-B4257495,2026-03-07T19:56:43.456187,CUST-4670,email,The product quality is terrible. I'm very disappointed.,I'm sorry to hear about this. I've escalated your case to our team.,Monitor,283.78,IN,open
+TKT-88485B9D,2026-02-21T13:45:43.456187,CUST-1828,chat,I need an invoice for my business purchase.,Your account has been unlocked. Please try again.,Wireless Earbuds,120.78,FR,pending
+TKT-0DB51DC4,2026-04-18T13:04:43.456187,CUST-1654,email,The product quality is terrible. I'm very disappointed.,We've reshipped your order. Here's your new tracking number.,Phone Case,65.5,AU,open
+TKT-BDE71C98,2026-02-24T04:40:43.456187,CUST-9723,email,The setup instructions are confusing. Can you help?,Thank you for reaching out. We'll resolve this within 24 hours.,Laptop Stand,17.22,FR,resolved
+TKT-948B79FD,2026-02-27T05:14:43.456187,CUST-5857,web,Great product! Just wondering about the warranty terms.,I apologize for the inconvenience. A refund has been processed.,SmartWatch Pro,265.75,FR,resolved
+TKT-FC748B1B,2026-03-15T23:53:43.456187,CUST-6979,email,Quick question about compatibility with my other devices.,I apologize for the inconvenience. A refund has been processed.,SmartWatch Pro,295.69,US,resolved
+TKT-35014A00,2026-04-18T23:31:43.456187,CUST-5865,web,The product quality is terrible. I'm very disappointed.,I apologize for the inconvenience. A refund has been processed.,Monitor,458.86,IN,resolved
+TKT-7A728A5A,2026-02-20T20:15:43.456187,CUST-4571,web,I want to return this product. It doesn't work as advertised.,,Wireless Earbuds,440.32,IN,open
+TKT-009690E4,2026-03-19T11:46:43.456187,CUST-1074,chat,Your website crashed when I was placing my order. Was it charged?,,Tablet,314.97,IN,pending
+TKT-217FC4BF,2026-02-26T11:02:43.456187,CUST-5718,web,Can I change my delivery address after placing the order?,Your account has been unlocked. Please try again.,Wireless Earbuds,370.21,AU,open
+TKT-1B4E2902,2026-04-27T07:31:43.456187,CUST-6029,web,Love the quality! How do I register my product?,Your account has been unlocked. Please try again.,Tablet,91.92,DE,resolved
+TKT-CACC2955,2026-05-16T09:45:43.456187,CUST-3008,chat,The coupon code isn't working at checkout. Please help.,Your account has been unlocked. Please try again.,Laptop Stand,413.96,AU,open
+TKT-2E74F097,2026-03-01T04:51:43.456187,CUST-4988,chat,Great product! Just wondering about the warranty terms.,This has been resolved. Thank you for your patience.,USB Hub,376.23,FR,resolved
+TKT-BA307B32,2026-04-14T03:14:43.456187,CUST-8909,chat,Great product! Just wondering about the warranty terms.,We've reshipped your order. Here's your new tracking number.,SmartWatch Pro,37.47,FR,open
+TKT-3FC24552,2026-04-23T16:48:43.456187,CUST-5744,chat,I ordered the wrong size. Can I exchange it?,,Wireless Earbuds,452.87,AU,open
+TKT-D485A856,2026-05-02T06:43:43.456187,CUST-7920,chat,I was charged twice for my purchase. Please refund the extra charge.,I apologize for the inconvenience. A refund has been processed.,Laptop Stand,21.18,IN,open
+TKT-82F4C1C5,2026-04-07T03:53:43.456187,CUST-5118,chat,The tracking number you provided doesn't show any updates.,,Monitor,389.5,SG,open
+TKT-5A24CA26,2026-04-18T22:25:43.456187,CUST-6750,email,My review was removed without explanation. Why?,I apologize for the inconvenience. A refund has been processed.,Tablet,238.85,US,pending
+TKT-DE80525A,2026-04-02T04:45:43.456187,CUST-7472,web,When will you restock this item? It's out of stock.,This has been resolved. Thank you for your patience.,Keyboard,187.95,AU,resolved

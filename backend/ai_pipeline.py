@@ -10,11 +10,8 @@ import vector_store
 
 logger = logging.getLogger(__name__)
 
-
-# Groq client (lazy singleton)
-
 _groq_client: Groq | None = None
-_BATCH_CONCURRENCY = 10
+_BATCH_CONCURRENCY = 3
 
 
 def _get_groq() -> Groq:
@@ -28,16 +25,13 @@ def _get_groq() -> Groq:
     return _groq_client
 
 
-
-# Low-level LLM call with retry
-
-
 @retry(
     stop=stop_after_attempt(3),
     wait=wait_exponential(multiplier=1, min=2, max=10),
     retry=retry_if_exception_type(Exception),
     reraise=True,
 )
+
 def _call_groq(messages: list[dict], system: str | None = None, max_tokens: int = 512) -> str:
     """
     Call the Groq chat completion endpoint.
@@ -83,14 +77,6 @@ _VALID_SENTIMENTS = {"positive", "neutral", "negative"}
 
 
 def analyze_ticket(message: str, agent_reply: str | None = None) -> dict:
-    """
-    Send a ticket message (and optional agent reply) to the LLM for enrichment.
-
-    Returns a dict with keys:
-        category, sentiment, frustration_score, key_issue, suggested_reply
-    Falls back to safe defaults on any parse / API error so the pipeline
-    never crashes the background task.
-    """
     context = f"Customer message:\n{message}"
     if agent_reply:
         context += f"\n\nExisting agent reply:\n{agent_reply}"
@@ -116,7 +102,6 @@ def analyze_ticket(message: str, agent_reply: str | None = None) -> dict:
             system=system,
             max_tokens=512,
         )
-        # Strip accidental markdown code fences the model may emit
         clean = raw.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
         result = json.loads(clean)
 
@@ -140,10 +125,11 @@ def analyze_ticket(message: str, agent_reply: str | None = None) -> dict:
 
     except json.JSONDecodeError as exc:
         logger.warning(f"JSON parse error in analyze_ticket: {exc} | raw={raw!r}")
-    except Exception as exc:
-        logger.error(f"analyze_ticket LLM call failed: {exc}")
 
-    # Safe fallback — never blocks the pipeline
+    except Exception as exc:
+        logger.error(
+            f"analyze_ticket LLM call failed — model={settings.groq_model}, error={exc}"
+        )
     return {
         "category": "other",
         "sentiment": "neutral",
@@ -155,10 +141,20 @@ def analyze_ticket(message: str, agent_reply: str | None = None) -> dict:
         ),
     }
 
-
-
 # Single-ticket enrichment (called by background tasks in tickets.py)
 
+import threading
+_groq_lock = threading.Lock()
+
+def _get_groq() -> Groq:
+    global _groq_client
+    if _groq_client is None:
+        with _groq_lock:
+            if _groq_client is None:
+                if not settings.groq_api_key:
+                    raise RuntimeError("GROQ_API_KEY is not set.")
+                _groq_client = Groq(api_key=settings.groq_api_key)
+    return _groq_client
 
 def process_ticket(ticket_id: int) -> Ticket | None:
     """

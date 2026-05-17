@@ -11,6 +11,29 @@ _client = None
 _collection = None
 _embedder = None
 
+import threading
+_embedder_lock = threading.Lock()
+_collection_lock = threading.Lock()
+
+def _get_embedder():
+    global _embedder
+    if _embedder is None:
+        with _embedder_lock:
+            if _embedder is None:   # double-checked
+                _embedder = SentenceTransformer(settings.embedding_model)
+    return _embedder
+
+def _get_collection():
+    global _client, _collection
+    if _collection is None:
+        with _collection_lock:
+            if _collection is None:  # double-checked
+                _client = chromadb.PersistentClient(path=settings.chroma_persist_dir)
+                _collection = _client.get_or_create_collection(
+                    name="support_tickets",
+                    metadata={"hnsw:space": "cosine"},
+                )
+    return _collection
 
 def _get_embedder():
     global _embedder

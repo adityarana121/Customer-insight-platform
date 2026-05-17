@@ -51,6 +51,20 @@ def get_ticket(ticket_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Ticket not found")
     return ticket
 
+@router.post("/reprocess-all")
+def reprocess_all(background_tasks: BackgroundTasks, db: Session = Depends(get_db)):
+    """
+    Reset processed=0 on ALL tickets and re-enrich them.
+    Use this to recover from a batch that failed due to a bad model name.
+    """
+    count = db.query(Ticket).update({"processed": 0})
+    db.commit()
+    logger.info(f"reprocess-all: reset {count} tickets, queuing batch enrichment.")
+    background_tasks.add_task(enrich_all_tickets)
+    return {
+        "message": f"Reset {count} tickets. AI enrichment queued.",
+        "count": count,
+    }
 
 @router.post("/upload-csv/")
 def upload_csv(
